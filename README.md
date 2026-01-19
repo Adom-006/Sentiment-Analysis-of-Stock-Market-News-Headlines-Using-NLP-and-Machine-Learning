@@ -1,2 +1,2 @@
 # Sentiment-Analysis-of-Stock-Market-News-Headlines-Using-NLP-and-Machine-Learning
-Financial sentiment analysis using NLP and machine learning on news headlines. Compares Naive Bayes, K-Means, SVM, and Random Forest models, with Random Forest achieving the best classification performance.
+An end-to-end financial sentiment analysis system leveraging NLP and machine learning techniques to interpret market sentiment from financial news headlines. The project compares Naive Bayes, K-Means, SVM, and Random Forest classifiers, highlighting the superior performance of Random Forest in handling complex sentiment patterns in financial text. Designed for researchers and developers interested in stock market analysis and financial NLP.
